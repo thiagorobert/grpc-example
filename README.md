@@ -118,3 +118,7 @@ curl -X POST localhost:8081/v1/response -d '{"message": "test"}'
 Use flag `--cert_path` to enable TLS. Note the Python gRPC server will also
 require flag `--private_key_path`. TLS data (certificate, private key) is
 available under `tls_data` directory.
+
+## License
+
+MIT (see [LICENSE](LICENSE)), except the protos under `google/api/`, which are Google's, under the Apache License 2.0 (see their headers).
